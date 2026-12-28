@@ -10,3 +10,6 @@ I work on the security of machine learning systems and on machine learning for s
 
 **Undergraduate thesis**
 - [Anomaly detection for credential stuffing on an LMS](https://github.com/tanhiee/graduation)
+
+**Course project**
+- [AI-SIEM](https://github.com/tanhiee/ai-siem): Elastic Stack monitoring with detection rules and live anomaly scoring
